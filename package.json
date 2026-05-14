@@ -1,0 +1,21 @@
+{
+  "name": "market-intelligence-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E test suite for Market Intelligence AI Stock Advisor",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:auth": "npx playwright test auth.spec.ts",
+    "test:dashboard": "npx playwright test dashboard.spec.ts",
+    "test:chat": "npx playwright test chat.spec.ts",
+    "test:news": "npx playwright test news-portfolio.spec.ts",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright show-report",
+    "test:ci": "npx playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
